@@ -1,11 +1,8 @@
-# Malicious Macro Generator LibreOffice/OpenOffice
-`.odt` Writer Document  
-`.ods` Calc Spreadsheet    
-`.odb` Base Database  
-`.odp` Impress Presentation  
-`.odg` Draw Drawing  
+# mmg_lo
+LibreOffice malicious macro generator
 
-### Note:
-This script was created for educational purposes only.  
-Macros should be enabled in LibreOffice/OpenOffice.  
-Windows payload is already detected, turn off your AV if you experiment some detection trouble.  
+## Installation
+install the package using `pipx` (recommended):
+```shell
+pipx install git+https://github.com/crypt0lith/mmg_lo.git
+```

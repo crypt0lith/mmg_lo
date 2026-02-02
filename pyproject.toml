@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools", "setuptools_scm"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mmg-lo"
+dynamic = ["version"]
+description = "LibreOffice malicious macro generator"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "crypt0lith" }]
+classifiers = [
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: POSIX",
+    "Environment :: Console",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+repository = "https://github.com/crypt0lith/mmg_lo.git"
+
+[project.scripts]
+mmg-lo = "mmg_lo.__main__:main"
+
+[tool.setuptools_scm]
+write_to = "mmg_lo/_version.py"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mmg_lo*"]

@@ -67,7 +67,7 @@ def parse_args():
         dest="port",
         help="reverse shell connects back to this port",
         type=int,
-        metavar="PORT",
+        metavar="RPORT",
         nargs="?",
         default=4444,
     )

@@ -1,4 +1,5 @@
-import os, os.path as osp
+import os
+import os.path as osp
 
 
 def macro_generate(workdir: str, vbacall: str, payload: str) -> str:
@@ -718,4 +719,3 @@ RUlEQVR42u3BAQ0AAADCoPdPbQ8HFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 AAAAAAAAAAAAAADwY71CAAHPQVVwAAAAAElFTkSuQmCC"""))
 
     # END thumbnails
-

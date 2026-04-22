@@ -1,4 +1,6 @@
-import os, os.path as osp
+import os
+import os.path as osp
+
 
 def macro_generate(workdir: str, vbacall: str, payload: str):
     basic_dir = osp.join(workdir, "Basic")
@@ -158,4 +160,3 @@ xmlns:db="urn:oasis:names:tc:opendocument:xmlns:database:1.0" office:version="1.
         f.write(settings_xml)
 
     # END settings.xml
-
